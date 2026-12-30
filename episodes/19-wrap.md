@@ -17,7 +17,9 @@ exercises: 0
 
 ::::::::::::::::::::::::::::::::::::::::::::::::::
 
-Leslie Lamport once said, "Writing is nature's way of showing you how sloppy your thinking is."
+Cartoonist Dick Guindon once wrote (as later quoted by computer scientist
+Leslie Lamport), "Writing is nature's way of letting you know how sloppy
+your thinking is."
 The same is true of programming:
 many things that seem obvious when we're thinking about them
 turn out to be anything but when we have to explain them precisely.
